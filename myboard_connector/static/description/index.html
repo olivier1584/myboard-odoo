@@ -1,0 +1,37 @@
+<section class="container">
+  <div class="row">
+    <div class="col-md-12 text-center">
+      <h1 style="color:#1e3a5f;">my-board: business dashboards for Odoo</h1>
+      <p class="lead">Sales, invoicing, purchases, stock and CRM indicators built from your Odoo data, without exports or spreadsheets.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" style="margin-top:30px;">
+  <h2>What this module does</h2>
+  <ul>
+    <li>Adds a <b>my-board</b> entry in the Odoo main menu that opens your my-board dashboards in a new tab.</li>
+    <li>Contains no Python code: it works on Odoo Online, Odoo.sh and on-premise.</li>
+    <li>Sends no data. my-board reads your Odoo data only after you create an API key and paste it into my-board yourself.</li>
+  </ul>
+
+  <h2>How my-board connects to Odoo</h2>
+  <ol>
+    <li>In Odoo, open <b>My Profile &gt; Account Security &gt; New API Key</b> (use a dedicated user if you prefer).</li>
+    <li>In my-board, add an Odoo connection with your Odoo URL, database, login and this API key.</li>
+    <li>my-board reads the selected models (contacts, products, sales orders, invoices, journal items, purchases, stock, CRM leads, projects) through the official Odoo API, in read-only mode, and refreshes them on a schedule.</li>
+  </ol>
+  <img src="screenshot_odoo.jpg" class="img img-fluid" style="border:1px solid #ddd;" alt="Odoo connection in my-board"/>
+
+  <h2>Dashboards</h2>
+  <p>KPIs, gauges, charts, tables with drill-down, scheduled e-mail delivery and a mobile view.</p>
+  <img src="screenshot_kpi.jpg" class="img img-fluid" style="border:1px solid #ddd;" alt="KPI gauges"/>
+  <img src="screenshot_detail.jpg" class="img img-fluid" style="border:1px solid #ddd; margin-top:20px;" alt="Detailed table"/>
+  <img src="screenshot_mobile.jpg" class="img img-fluid" style="border:1px solid #ddd; margin-top:20px;" alt="Mobile view"/>
+
+  <h2>External service and data</h2>
+  <p>my-board is an external, paid service. The data read from Odoo is stored by my-board for the sole purpose of displaying your dashboards. Nothing is sent from Odoo unless you create an API key and enter it in my-board.</p>
+
+  <h2>Support</h2>
+  <p>Contact: <a href="mailto:contact@my-board.fr">contact@my-board.fr</a></p>
+</section>

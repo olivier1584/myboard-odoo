@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_open_myboard" model="ir.actions.act_url">
+        <field name="name">my-board</field>
+        <field name="url">https://my-board.fr/?utm_source=odoo&amp;utm_medium=apps_store</field>
+        <field name="target">new</field>
+    </record>
+    <menuitem id="menu_myboard_root" name="my-board"
+              web_icon="myboard_connector,static/description/icon.png"
+              action="action_open_myboard" sequence="90"/>
+</odoo>
