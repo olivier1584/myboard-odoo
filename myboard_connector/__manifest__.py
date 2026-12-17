@@ -1,7 +1,7 @@
 {
     'name': 'my-board Dashboards',
     'summary': 'Business dashboards and KPIs on your Odoo data (sales, invoices, stock, CRM), read-only via the Odoo API',
-    'version': '18.0.1.0.0',
+    'version': '17.0.1.0.0',
     'category': 'Productivity',
     'author': 'my-board',
     'website': 'https://my-board.fr',
